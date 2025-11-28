@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpydiStudio - Next-Gen Mobile Game Studio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Particle Background -->
+    <div class="particles" id="particles"></div>
+
+    <!-- SECTION 1: HERO -->
+    <section id="hero" class="section hero-section">
+        <div class="fog fog-1"></div>
+        <div class="fog fog-2"></div>
+
+        <div class="hero-content">
+            <div class="spider-logo-container">
+                <svg class="spider-logo" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Spider Body -->
+                    <ellipse cx="100" cy="100" rx="30" ry="40" fill="#ff0000" opacity="0.9"/>
+                    <circle cx="100" cy="85" r="25" fill="#cc0000"/>
+
+                    <!-- Spider Eyes -->
+                    <circle cx="92" cy="80" r="4" fill="#ffffff"/>
+                    <circle cx="108" cy="80" r="4" fill="#ffffff"/>
+                    <circle cx="94" cy="82" r="2" fill="#000000"/>
+                    <circle cx="106" cy="82" r="2" fill="#000000"/>
+
+                    <!-- Long Legs - Right Side -->
+                    <path d="M 130 90 Q 160 70 180 50" stroke="#ff0000" stroke-width="3" fill="none" stroke-linecap="round"/>
+                    <path d="M 130 100 Q 165 100 185 95" stroke="#ff0000" stroke-width="3" fill="none" stroke-linecap="round"/>
+                    <path d="M 130 110 Q 160 130 180 150" stroke="#ff0000" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+                    <!-- Long Legs - Left Side -->
+                    <path d="M 70 90 Q 40 70 20 50" stroke="#ff0000" stroke-width="3" fill="none" stroke-linecap="round"/>
+                    <path d="M 70 100 Q 35 100 15 95" stroke="#ff0000" stroke-width="3" fill="none" stroke-linecap="round"/>
+                    <path d="M 70 110 Q 40 130 20 150" stroke="#ff0000" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+                    <!-- Glow Effect -->
+                    <ellipse cx="100" cy="100" rx="30" ry="40" fill="url(#spiderGlow)" opacity="0.3"/>
+
+                    <defs>
+                        <radialGradient id="spiderGlow">
+                            <stop offset="0%" style="stop-color:#ff0000;stop-opacity:0.8" />
+                            <stop offset="100%" style="stop-color:#ff0000;stop-opacity:0" />
+                        </radialGradient>
+                    </defs>
+                </svg>
+
+                <!-- Soundwave Animation -->
+                <div class="soundwave">
+                    <div class="wave wave-1"></div>
+                    <div class="wave wave-2"></div>
+                    <div class="wave wave-3"></div>
+                </div>
+            </div>
+
+            <h1 class="studio-name">SPYDISTUDIO</h1>
+            <div class="hero-tagline">NEXT-GEN MOBILE EXPERIENCE</div>
+        </div>
+
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+            <span>SCROLL</span>
+        </div>
+
+        <div class="red-light red-light-left"></div>
+        <div class="red-light red-light-right"></div>
+    </section>
+
+    <!-- SECTION 2: WHO WE ARE -->
+    <section id="about" class="section about-section">
+        <div class="parallax-bg parallax-about"></div>
+
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title fade-in">WHO WE ARE</h2>
+                <div class="red-line"></div>
+            </div>
+
+            <div class="about-content fade-in">
+                <p class="about-text">
+                    We are a next-gen mobile game studio creating fast, stylish,
+                    and addictive action experiences.
+                </p>
+                <p class="about-subtext">
+                    Born from passion. Built for players. Designed to dominate.
+                </p>
+            </div>
+
+            <div class="floating-elements">
+                <div class="float-particle particle-1"></div>
+                <div class="float-particle particle-2"></div>
+                <div class="float-particle particle-3"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: OUR GAME -->
+    <section id="game" class="section game-section">
+        <div class="container-wide">
+            <div class="section-header">
+                <h2 class="section-title fade-in">OUR MOBILE EXPERIENCE</h2>
+                <div class="red-line"></div>
+            </div>
+
+            <div class="game-showcase">
+                <div class="game-logo-side fade-in">
+                    <div class="game-logo-wrapper">
+                        <svg class="game-logo" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Stylized game logo -->
+                            <circle cx="150" cy="150" r="120" fill="none" stroke="#ff0000" stroke-width="4"/>
+                            <circle cx="150" cy="150" r="100" fill="none" stroke="#ff0000" stroke-width="2" opacity="0.5"/>
+
+                            <!-- Spider silhouette in center -->
+                            <ellipse cx="150" cy="150" rx="20" ry="30" fill="#ff0000"/>
+                            <circle cx="150" cy="140" r="15" fill="#cc0000"/>
+
+                            <!-- Stylized legs -->
+                            <path d="M 170 145 L 190 130" stroke="#ff0000" stroke-width="2"/>
+                            <path d="M 170 150 L 195 150" stroke="#ff0000" stroke-width="2"/>
+                            <path d="M 170 155 L 190 170" stroke="#ff0000" stroke-width="2"/>
+                            <path d="M 130 145 L 110 130" stroke="#ff0000" stroke-width="2"/>
+                            <path d="M 130 150 L 105 150" stroke="#ff0000" stroke-width="2"/>
+                            <path d="M 130 155 L 110 170" stroke="#ff0000" stroke-width="2"/>
+
+                            <!-- Text -->
+                            <text x="150" y="240" text-anchor="middle" fill="#ff0000" font-size="24" font-weight="bold" font-family="Bebas Neue, sans-serif">UNTITLED</text>
+                            <text x="150" y="260" text-anchor="middle" fill="#ffffff" font-size="12" font-family="Rajdhani, sans-serif">COMING SOON</text>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="game-video-side fade-in">
+                    <div class="video-wrapper">
+                        <div class="video-placeholder">
+                            <div class="video-overlay">
+                                <div class="play-icon">▶</div>
+                                <p>GAMEPLAY PREVIEW</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="https://play.google.com" target="_blank" class="google-play-badge">
+                        <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play">
+                    </a>
+                </div>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-box fade-in">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Fast Rogue-Survival Action</h3>
+                    <p>Intense combat that tests your reflexes and strategy</p>
+                </div>
+
+                <div class="feature-box fade-in">
+                    <div class="feature-icon">🌍</div>
+                    <h3>Hand-Built Worlds</h3>
+                    <p>Every environment crafted with precision and detail</p>
+                </div>
+
+                <div class="feature-box fade-in">
+                    <div class="feature-icon">⚔️</div>
+                    <h3>Skill-Driven Combat</h3>
+                    <p>Master the mechanics, dominate the battlefield</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: OUR VISION -->
+    <section id="vision" class="section vision-section">
+        <div class="red-fog"></div>
+        <div class="parallax-bg parallax-vision"></div>
+
+        <div class="container">
+            <div class="vision-content fade-in">
+                <div class="red-separator"></div>
+                <h2 class="vision-title">OUR VISION</h2>
+                <p class="vision-text">
+                    We build games for mobile today — and PC tomorrow.
+                </p>
+                <div class="red-separator"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: CONTACT -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title fade-in">GET IN TOUCH</h2>
+                <div class="red-line"></div>
+            </div>
+
+            <form class="contact-form fade-in">
+                <div class="form-group">
+                    <input type="text" id="name" placeholder="YOUR NAME" required>
+                </div>
+
+                <div class="form-group">
+                    <input type="email" id="email" placeholder="YOUR EMAIL" required>
+                </div>
+
+                <div class="form-group">
+                    <textarea id="message" rows="5" placeholder="YOUR MESSAGE" required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    <span>SEND MESSAGE</span>
+                    <div class="btn-glow"></div>
+                </button>
+            </form>
+
+            <div class="social-links fade-in">
+                <a href="#" class="social-icon">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/>
+                    </svg>
+                </a>
+                <a href="#" class="social-icon">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/>
+                    </svg>
+                </a>
+                <a href="#" class="social-icon">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                        <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" fill="#000"/>
+                        <circle cx="17.5" cy="6.5" r="1.5" fill="#000"/>
+                    </svg>
+                </a>
+                <a href="#" class="social-icon">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M21.543 6.498C22 8.28 22 12 22 12s0 3.72-.457 5.502c-.254.985-.997 1.76-1.938 2.022C17.896 20 12 20 12 20s-5.893 0-7.605-.476c-.945-.266-1.687-1.04-1.938-2.022C2 15.72 2 12 2 12s0-3.72.457-5.502c.254-.985.997-1.76 1.938-2.022C6.107 4 12 4 12 4s5.896 0 7.605.476c.945.266 1.687 1.04 1.938 2.022zM10 15.5l6-3.5-6-3.5v7z"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>&copy; 2025 SpydiStudio. All rights reserved.</p>
+        </footer>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
